@@ -38,3 +38,7 @@ java lab_CPEN358.BlackJackDemo
 4. Choose **Si** to continue or **No** to exit.
 
 The game ends when the player runs out of money or chooses to stop playing.
+
+## Contributors
+
+This was a group project for a Java OOP class
